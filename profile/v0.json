@@ -4,7 +4,7 @@
   "AccessToken": "<your-access-token>",
   "AccessTokenSecret": "<your-access-secret>",
   "ServicePrincipalID": "<your-service-principal-id>",
-  "ServicePrincipalKeyID": "<your-service-principal-key-kid>",
+  "ServicePrincipalKeyKID": "<your-service-principal-key-kid>",
   "PrivateKeyPEMPath": "/path/to/cert.key",
   "ArgumentMatchMode": "exact",
   "DefaultOutputType": "table",
