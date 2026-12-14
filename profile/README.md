@@ -8,14 +8,14 @@
 
 ## ディレクトリ・パス構造
 
-プロファイルは `$HOME/.config/sakura/<profila-name>/config.yaml` に配置されます。例えば `skr config create example` で生成した場合は `$HOME/.config/sakura/example/config.yaml` となります。プロファイルのデフォルト名は `default` です。
+プロファイルは `$HOME/.config/sakura/<profile-name>/config.yaml` に配置されます。例えば `skr config create example` で生成した場合は `$HOME/.config/sakura/example/config.yaml` となります。プロファイルのデフォルト名は `default` です。
 
 ### 現在のプロファイルの指定方法
 
 複数プロファイルが存在している場合、 `current` ファイルで現在のプロファイル名を指定します。例えば現在指しているプロファイルが `example` の場合には以下のようになります。
 
 ```
-% cat ~/config/sakura/current
+% cat ~/.config/sakura/current
 example
 ```
 
